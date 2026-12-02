@@ -1,0 +1,21 @@
+# Local credentials and data — never commit.
+# All tokens/cookies live under data/ (spotify_token.json, spotify_pkce.json,
+# ytmusic_browser.json, app.sqlite3); the directory is ignored wholesale.
+data/
+*.sqlite3
+*.db
+spotify_token.json
+spotify_pkce.json
+ytmusic_browser.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
